@@ -1,0 +1,24 @@
+# Created by: RoxyEmanuel
+
+# API Framework
+fastapi==0.115.0
+uvicorn[standard]==0.31.0
+python-dotenv==1.0.1
+
+# HTTP & Scraping  
+curl_cffi==0.7.1
+requests==2.32.3
+beautifulsoup4==4.12.3
+
+# Video/M3U8
+m3u8==3.6.0
+m3u8-To-MP4==0.1.11
+
+# Subtitle
+vtt_to_srt3==0.2.0.3
+
+# Crypto
+pycryptodomex==3.21.0
+
+# Logging
+loguru==0.7.2
